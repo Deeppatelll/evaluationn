@@ -11,7 +11,7 @@ const connection = mysql.createConnection({
 connection.connect((err) => {
   if (err) {
     console.log("MySQL connection failed:", err.message);
-  } else {
+  }else {
     console.log("MySQL connected successfully");
   }
 });
